@@ -39,7 +39,7 @@ void risovanie(char c,int x,int y,int z)
 	int d = a + z;
 	int f = z - y;
 	int p = x - a;
-	for (int i = 0; i < a; i++)//âåğõíÿÿ ïîëîâèíà êâàäğàòà 1
+	for (int i = 0; i < a; i++)//Ğ²ĞµÑ€Ñ…Ğ½ÑÑ Ğ¿Ğ¾Ğ»Ğ¾Ğ²Ğ¸Ğ½Ğ° ĞºĞ²Ğ°Ğ´Ñ€Ğ°Ñ‚Ğ° 1
 	{
 		for (int j = 0; j < x; j++)
 		{
@@ -47,7 +47,7 @@ void risovanie(char c,int x,int y,int z)
 		}
 		putchar('\n');
 	}
-	for (int i = 0; i < p; i++)//ëåâûé íèæíèé óãîë êâàäğàòà 1 è ïğàâûé âåğõíèé óãîë êâàäğàòà 3
+	for (int i = 0; i < p; i++)//Ğ»ĞµĞ²Ñ‹Ğ¹ Ğ½Ğ¸Ğ¶Ğ½Ğ¸Ğ¹ ÑƒĞ³Ğ¾Ğ» ĞºĞ²Ğ°Ğ´Ñ€Ğ°Ñ‚Ğ° 1 Ğ¸ Ğ¿Ñ€Ğ°Ğ²Ñ‹Ğ¹ Ğ²ĞµÑ€Ñ…Ğ½Ğ¸Ğ¹ ÑƒĞ³Ğ¾Ğ» ĞºĞ²Ğ°Ğ´Ñ€Ğ°Ñ‚Ğ° 3
 	{
 		s = 0;
 		for (int j = 0; j < d; j++)
@@ -59,7 +59,7 @@ void risovanie(char c,int x,int y,int z)
 		putchar('\n');
 	}
 
-	for (int i = 0; i < f; i++)//ëåâûé íèæíèé óãîë êâàäğàòà 3
+	for (int i = 0; i < f; i++)//Ğ»ĞµĞ²Ñ‹Ğ¹ Ğ½Ğ¸Ğ¶Ğ½Ğ¸Ğ¹ ÑƒĞ³Ğ¾Ğ» ĞºĞ²Ğ°Ğ´Ñ€Ğ°Ñ‚Ğ° 3
 	{
 		s = 0;
 		for (int j = 0; j < d; j++)

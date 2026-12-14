@@ -1,11 +1,11 @@
-﻿#include<stdio.h>
+#include<stdio.h>
 #include<stdlib.h>
 #include "Header.h"
 void main()
 {
+	system("chcp 65001");
 	int com,x,y,z,X,Y,Z;
 	char c;
-	system("chcp 1251");
 	puts("Введите символ, из которого будет состоять фигура");
 	c = input_c();
 	puts("Введите размеры первой фигуры (квадратов 1, 2 и 3 (Размер квадрата 2 должен быть меньше квадратов 1 и 3))");
